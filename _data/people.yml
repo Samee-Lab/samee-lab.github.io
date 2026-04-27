@@ -1,0 +1,62 @@
+- name: "Hassan Samee"
+  role: "Principal Investigator"
+  bio: "Placeholder bio. Add PI research focus, lab leadership summary, and links."
+  links:
+    github: ""
+    scholar: ""
+    pubmed: ""
+    website: ""
+
+- name: "Cameron Walker"
+  role: "Bioinformatics Programmer and Technical Admin"
+  bio: "Placeholder bio. Add computational biology, infrastructure, and project support summary."
+  links:
+    github: ""
+    scholar: ""
+    pubmed: ""
+    website: ""
+
+- name: "Taotao Tan"
+  role: "Graduate Student"
+  bio: "Placeholder bio. Add research interests and project focus."
+  links:
+    github: ""
+    scholar: ""
+    pubmed: ""
+    website: ""
+
+- name: "Shiyi Wu"
+  role: "Graduate Student"
+  bio: "Placeholder bio. Add research interests and project focus."
+  links:
+    github: ""
+    scholar: ""
+    pubmed: ""
+    website: ""
+
+- name: "Tanjida Kabir"
+  role: "Postdoctoral Fellow"
+  bio: "Placeholder bio. Add research interests and project focus."
+  links:
+    github: ""
+    scholar: ""
+    pubmed: ""
+    website: ""
+
+- name: "Elias Awad"
+  role: "MD Researcher"
+  bio: "Placeholder bio. Add clinical/research focus and project involvement."
+  links:
+    github: ""
+    scholar: ""
+    pubmed: ""
+    website: ""
+
+- name: "Carolyn Martin"
+  role: "Intern / Developer"
+  bio: "Placeholder bio. Add development focus and project involvement."
+  links:
+    github: ""
+    scholar: ""
+    pubmed: ""
+    website: ""
