@@ -19,6 +19,10 @@ Samee Lab develops computational approaches for genomics, spatial transcriptomic
 
 See the Projects page for active public-facing research summaries.
 
+## Lab Members
+
+{% include people_profiles.html %}
+
 ## Software
 
 See the Software page for public repositories and tools.

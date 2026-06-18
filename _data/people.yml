@@ -1,6 +1,12 @@
 - name: "Hassan Samee"
   role: "Principal Investigator"
   bio: "Placeholder bio. Add PI research focus, lab leadership summary, and links."
+  research_interests: []
+  project:
+    title: ""
+    summary: ""
+    status: ""
+    collaborators: []
   links:
     github: ""
     scholar: ""
@@ -10,6 +16,12 @@
 - name: "Cameron Walker"
   role: "Bioinformatics Programmer and Technical Admin"
   bio: "Placeholder bio. Add computational biology, infrastructure, and project support summary."
+  research_interests: []
+  project:
+    title: ""
+    summary: ""
+    status: ""
+    collaborators: []
   links:
     github: ""
     scholar: ""
@@ -18,16 +30,35 @@
 
 - name: "Taotao Tan"
   role: "Graduate Student"
-  bio: "Placeholder bio. Add research interests and project focus."
+  bio: "Taotao Tan is a PhD student in the Quantitative and Computational Biosciences program. He was trained in statistical genetics and aims to identify effector genes and variants for complex diseases. He enjoys gaming and playing guitar in his free time."
+  research_interests:
+    - "Statistical genetics"
+    - "Algorithmic approaches for complex traits"
+    - "Effector gene discovery"
+  project:
+    title: "Kernelized approach enables explainable gene prioritization for complex traits"
+    summary: ""
+    status: "Manuscript"
+    collaborators: []
   links:
-    github: ""
-    scholar: ""
+    github: "https://github.com/JasonTan-code"
+    scholar: "https://scholar.google.com/citations?user=7ehehAIAAAAJ&hl=en"
     pubmed: ""
-    website: ""
+    website: "https://jasontan-code.github.io/"
 
 - name: "Shiyi Wu"
-  role: "Graduate Student"
-  bio: "Placeholder bio. Add research interests and project focus."
+  role: "PhD Student"
+  bio: "Shiyi Wu is a PhD student in the Samee Lab at Baylor College of Medicine. Her work focuses on developing computational methods to model tumor evolution using single-cell and spatial transcriptomics data."
+  research_interests:
+    - "Machine learning for biological systems"
+    - "Spatial omics"
+    - "Computational modeling of disease progression"
+  project:
+    title: "Cross-tissue trajectory inference of osteosarcoma progression"
+    summary: "This project models the evolutionary relationship between primary bone tumors and lung metastases in osteosarcoma using single-cell and spatial transcriptomics data. The team is developing a graph-based framework to infer biologically plausible transition paths between cell states across tissues, enabling identification of dissemination routes and metastatic adaptation programs."
+    status: "Manuscript"
+    collaborators:
+      - "Dr. Jason Yustein Lab, Emory University"
   links:
     github: ""
     scholar: ""
@@ -37,6 +68,12 @@
 - name: "Tanjida Kabir"
   role: "Postdoctoral Fellow"
   bio: "Placeholder bio. Add research interests and project focus."
+  research_interests: []
+  project:
+    title: ""
+    summary: ""
+    status: ""
+    collaborators: []
   links:
     github: ""
     scholar: ""
@@ -46,6 +83,12 @@
 - name: "Elias Awad"
   role: "MD Researcher"
   bio: "Placeholder bio. Add clinical/research focus and project involvement."
+  research_interests: []
+  project:
+    title: ""
+    summary: ""
+    status: ""
+    collaborators: []
   links:
     github: ""
     scholar: ""
@@ -53,8 +96,26 @@
     website: ""
 
 - name: "Carolyn Martin"
-  role: "Intern / Developer"
-  bio: "Placeholder bio. Add development focus and project involvement."
+  role: "Research Intern"
+  bio: "Carolyn is an undergraduate studying mathematics at the University of Texas at Austin. She is learning the ins and outs of research from the Samee Lab and uses causal analysis, machine learning, and statistics to model biological processes."
+  research_interests:
+    - "Machine learning"
+    - "Disease modeling"
+    - "Causal and counterfactual analysis"
+    - "Graph theory"
+    - "Biological dynamics"
+  project:
+    title: "Applying causal analysis to model dynamics in YAPon cardiomyocytes"
+    summary: "This project leverages causal analysis and machine learning algorithms to measure relationships between transcription factors and genes relevant to the YAPon experiment's microenvironment. The work aims to identify important transcription factors and help determine a causal framework between these transcription factors and genes in the cardiomyocyte renewal niche, supporting research into heart disease."
+    status: "Active"
+    collaborators:
+      - "Md. Abul Hassan Samee"
+      - "Cameron Walker"
+      - "Taotao Tan"
+      - "Fansen Meng"
+      - "Jeffrey D. Steimle"
+      - "James F. Martin"
+      - "TBD"
   links:
     github: ""
     scholar: ""

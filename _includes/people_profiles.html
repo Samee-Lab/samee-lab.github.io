@@ -1,0 +1,36 @@
+{% for person in site.data.people %}
+## {{ person.name }}
+
+**{{ person.role }}**
+
+{{ person.bio }}
+
+{% if person.research_interests and person.research_interests.size > 0 %}
+**Research Interests:** {{ person.research_interests | join: ", " }}
+{% endif %}
+
+{% if person.project and person.project.title %}
+**Current Project:** {{ person.project.title }}
+
+{% if person.project.summary %}
+{{ person.project.summary }}
+{% endif %}
+
+{% if person.project.status %}
+**Status:** {{ person.project.status }}
+{% endif %}
+
+{% if person.project.collaborators and person.project.collaborators.size > 0 %}
+**Collaborators:** {{ person.project.collaborators | join: ", " }}
+{% endif %}
+{% endif %}
+
+{% if person.links.github or person.links.scholar or person.links.pubmed or person.links.website %}
+**Links:**
+{% if person.links.github %}[GitHub]({{ person.links.github }}){% endif %}
+{% if person.links.scholar %} · [Google Scholar]({{ person.links.scholar }}){% endif %}
+{% if person.links.pubmed %} · [PubMed]({{ person.links.pubmed }}){% endif %}
+{% if person.links.website %} · [Website]({{ person.links.website }}){% endif %}
+{% endif %}
+
+{% endfor %}
