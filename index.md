@@ -3,9 +3,11 @@ layout: home
 title: Samee Lab
 ---
 
-# Samee Lab
-
 Samee Lab develops computational approaches for genomics, spatial transcriptomics, regulatory biology, and multi-omic discovery.
+
+## Lab Members
+
+{% include people_profiles.html %}
 
 ## Research Areas
 
@@ -18,10 +20,6 @@ Samee Lab develops computational approaches for genomics, spatial transcriptomic
 ## Current Projects
 
 See the Projects page for active public-facing research summaries.
-
-## Lab Members
-
-{% include people_profiles.html %}
 
 ## Software
 

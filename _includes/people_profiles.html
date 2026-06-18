@@ -9,14 +9,14 @@
 **Research Interests:** {{ person.research_interests | join: ", " }}
 {% endif %}
 
-{% if person.project and person.project.title %}
+{% if person.project and person.project.title != "" %}
 **Current Project:** {{ person.project.title }}
 
-{% if person.project.summary %}
+{% if person.project.summary != "" %}
 {{ person.project.summary }}
 {% endif %}
 
-{% if person.project.status %}
+{% if person.project.status != "" %}
 **Status:** {{ person.project.status }}
 {% endif %}
 
@@ -25,12 +25,12 @@
 {% endif %}
 {% endif %}
 
-{% if person.links.github or person.links.scholar or person.links.pubmed or person.links.website %}
+{% if person.links.github != "" or person.links.scholar != "" or person.links.pubmed != "" or person.links.website != "" %}
 **Links:**
-{% if person.links.github %}[GitHub]({{ person.links.github }}){% endif %}
-{% if person.links.scholar %} · [Google Scholar]({{ person.links.scholar }}){% endif %}
-{% if person.links.pubmed %} · [PubMed]({{ person.links.pubmed }}){% endif %}
-{% if person.links.website %} · [Website]({{ person.links.website }}){% endif %}
+{% if person.links.github != "" %}[GitHub]({{ person.links.github }}){% endif %}
+{% if person.links.scholar != "" %} · [Google Scholar]({{ person.links.scholar }}){% endif %}
+{% if person.links.pubmed != "" %} · [PubMed]({{ person.links.pubmed }}){% endif %}
+{% if person.links.website != "" %} · [Website]({{ person.links.website }}){% endif %}
 {% endif %}
 
 {% endfor %}
